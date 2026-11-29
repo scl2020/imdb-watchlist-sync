@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1383,
-  "updated_at_utc": "2026-11-29T01:13:03+00:00",
+  "count": 1382,
+  "updated_at_utc": "2026-11-29T08:52:50+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -9680,7 +9680,7 @@
       "title": "God's Creatures",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 6,
+      "imdb_rating": 6.1,
       "genres": [
         "Drama"
       ],
@@ -14949,7 +14949,7 @@
         "Thriller"
       ],
       "runtime_minutes": 101,
-      "plot": "A journey to the dark cutting edge of desires, lies and wickedness of a love triangle, from the moment a child is mysteriously kidnapped.",
+      "plot": "A missing child draws a police investigation into the fractured marriage of a husband concealing an affair, while his former lover's growing resentment exposes a web of deception, obsession, and increasingly disturbing consequences.",
       "imdb_url": "https://www.imdb.com/title/tt2861532/"
     },
     {
@@ -15948,7 +15948,7 @@
       "title": "Finding Emily",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.9,
+      "imdb_rating": 6.8,
       "genres": [
         "Comedy",
         "Romance"
@@ -16605,21 +16605,6 @@
       "runtime_minutes": 103,
       "plot": "Years after her Hollywood breakthrough, a talented actress whose career has stalled fights for her second act.",
       "imdb_url": "https://www.imdb.com/title/tt34385184/"
-    },
-    {
-      "imdb_id": "tt34385689",
-      "title": "Paper Tiger",
-      "year": 2026,
-      "type": "Movie",
-      "imdb_rating": 7,
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime_minutes": 114,
-      "plot": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
-      "imdb_url": "https://www.imdb.com/title/tt34385689/"
     },
     {
       "imdb_id": "tt34386754",
@@ -17945,7 +17930,7 @@
       "title": "Ghosts: The Possession of Button House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.9,
+      "imdb_rating": 7.8,
       "genres": [
         "Comedy",
         "Fantasy",
@@ -20229,7 +20214,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.9,
+      "imdb_rating": 8,
       "genres": [
         "Biography",
         "Crime",
