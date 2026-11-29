@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1383,
-  "updated_at_utc": "2026-11-28T19:55:33+00:00",
+  "updated_at_utc": "2026-11-29T01:13:03+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -13189,7 +13189,7 @@
       "title": "Lore",
       "year": 2012,
       "type": "Movie",
-      "imdb_rating": 7.1,
+      "imdb_rating": 7,
       "genres": [
         "Drama",
         "Romance",
@@ -16761,7 +16761,7 @@
       "title": "Focker In-Law",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.3,
       "genres": [
         "Comedy",
         "Drama"
@@ -17149,7 +17149,7 @@
       "title": "The Further Mis-Adventures of Cliff Booth",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.8,
+      "imdb_rating": 7.9,
       "genres": [
         "Action",
         "Comedy",
@@ -17644,7 +17644,7 @@
       "title": "Club Kid",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 8.2,
+      "imdb_rating": 8.1,
       "genres": [
         "Comedy",
         "Drama"
