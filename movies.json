@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1382,
-  "updated_at_utc": "2026-11-29T17:42:16+00:00",
+  "updated_at_utc": "2026-11-29T23:22:27+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -9680,7 +9680,7 @@
       "title": "God's Creatures",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 6.1,
+      "imdb_rating": 6,
       "genres": [
         "Drama"
       ],
@@ -20214,7 +20214,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 8,
+      "imdb_rating": 8.2,
       "genres": [
         "Biography",
         "Crime",
