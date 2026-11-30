@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1382,
-  "updated_at_utc": "2026-11-30T04:29:30+00:00",
+  "updated_at_utc": "2026-11-30T16:04:35+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -14584,7 +14584,7 @@
       "title": "The Rivals of Amziah King",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 6.6,
+      "imdb_rating": 6.5,
       "genres": [
         "Crime",
         "Drama",
@@ -15948,7 +15948,7 @@
       "title": "Finding Emily",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.9,
+      "imdb_rating": 6.8,
       "genres": [
         "Comedy",
         "Romance"
@@ -18595,6 +18595,7 @@
       "type": "Movie",
       "imdb_rating": 6.6,
       "genres": [
+        "Comedy",
         "Drama"
       ],
       "runtime_minutes": 107,
