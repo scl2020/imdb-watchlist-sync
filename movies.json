@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1382,
-  "updated_at_utc": "2026-12-01T06:45:26+00:00",
+  "updated_at_utc": "2026-12-02T03:41:27+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -1500,7 +1500,7 @@
         "War"
       ],
       "runtime_minutes": 144,
-      "plot": "A group of U.S. soldiers sneaks across enemy lines in WWII France to get their hands on a secret stash of Nazi treasure.",
+      "plot": "A group of U.S. soldiers sneak across enemy lines in WW-II France to get their hands on a secret stash of Nazi treasure.",
       "imdb_url": "https://www.imdb.com/title/tt0065938/"
     },
     {
@@ -1627,6 +1627,7 @@
       "imdb_rating": 7.3,
       "genres": [
         "Crime",
+        "Drama",
         "Thriller"
       ],
       "runtime_minutes": 112,
@@ -9680,7 +9681,7 @@
       "title": "God's Creatures",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 6.1,
+      "imdb_rating": 6,
       "genres": [
         "Drama"
       ],
@@ -14914,7 +14915,7 @@
       "title": "Whalefall",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.6,
+      "imdb_rating": 6.5,
       "genres": [
         "Adventure",
         "Drama",
@@ -15948,7 +15949,7 @@
       "title": "Finding Emily",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.9,
+      "imdb_rating": 6.8,
       "genres": [
         "Comedy",
         "Romance"
@@ -16611,7 +16612,7 @@
       "title": "Once Upon a Time in the Middle East",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 8.3,
+      "imdb_rating": 8.2,
       "genres": [
         "Drama",
         "War"
@@ -17167,7 +17168,7 @@
       "title": "Behemoth!",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.1,
+      "imdb_rating": 7.2,
       "genres": [
         "Drama",
         "Music"
@@ -20215,7 +20216,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.1,
+      "imdb_rating": 6.3,
       "genres": [
         "Biography",
         "Crime",
