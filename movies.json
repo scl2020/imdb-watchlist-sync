@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1382,
-  "updated_at_utc": "2026-12-02T03:41:27+00:00",
+  "count": 1384,
+  "updated_at_utc": "2026-12-03T03:13:38+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -2053,6 +2053,7 @@
       "imdb_rating": 7.5,
       "genres": [
         "Horror",
+        "Musical",
         "Mystery",
         "Thriller"
       ],
@@ -9754,7 +9755,8 @@
       "type": "Movie",
       "imdb_rating": 8.2,
       "genres": [
-        "Drama"
+        "Drama",
+        "Romance"
       ],
       "runtime_minutes": 132,
       "plot": "A story of love between a mentally-ill father who was wrongly accused of murder and his lovely six year old daughter. Prison will be their home. Based on the 2013 Korean movie Miracle in Cell No. 7 (2013).",
@@ -11638,7 +11640,7 @@
       "title": "Cha Cha Real Smooth",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 7.3,
+      "imdb_rating": 7.2,
       "genres": [
         "Comedy",
         "Drama"
@@ -11768,6 +11770,20 @@
       "runtime_minutes": 101,
       "plot": "A family that has been haunted by an evil spirit for years. Their safety and their surroundings come into question when one of the children questions if the evil is real.",
       "imdb_url": "https://www.imdb.com/title/tt14415204/"
+    },
+    {
+      "imdb_id": "tt1441940",
+      "title": "Broken",
+      "year": 2012,
+      "type": "Movie",
+      "imdb_rating": 7.2,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime_minutes": 91,
+      "plot": "Three suburban English families' lives intertwine with tragic consequences.",
+      "imdb_url": "https://www.imdb.com/title/tt1441940/"
     },
     {
       "imdb_id": "tt1441952",
@@ -14972,7 +14988,7 @@
       "title": "Rent Free",
       "year": 2024,
       "type": "Movie",
-      "imdb_rating": 5.8,
+      "imdb_rating": 5.7,
       "genres": [
         "Comedy",
         "Drama"
@@ -15448,7 +15464,7 @@
       "title": "Jazzy",
       "year": 2024,
       "type": "Movie",
-      "imdb_rating": 6.1,
+      "imdb_rating": 6,
       "genres": [
         "Drama"
       ],
@@ -16560,6 +16576,21 @@
       "imdb_url": "https://www.imdb.com/title/tt34379307/"
     },
     {
+      "imdb_id": "tt34382912",
+      "title": "The Gallerist",
+      "year": 2026,
+      "type": "Movie",
+      "imdb_rating": 5.1,
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime_minutes": 94,
+      "plot": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
+      "imdb_url": "https://www.imdb.com/title/tt34382912/"
+    },
+    {
       "imdb_id": "tt34384900",
       "title": "Love of Your Life",
       "year": 2026,
@@ -16865,7 +16896,7 @@
       "title": "La bola negra",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 8.2,
+      "imdb_rating": 8.1,
       "genres": [
         "Drama",
         "History",
@@ -17168,7 +17199,7 @@
       "title": "Behemoth!",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.1,
       "genres": [
         "Drama",
         "Music"
@@ -17449,7 +17480,7 @@
       "title": "Artificial",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.1,
       "genres": [
         "Biography",
         "Comedy",
@@ -17480,7 +17511,7 @@
       "title": "Fatherland",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.3,
       "genres": [
         "Biography",
         "Drama",
@@ -17540,7 +17571,7 @@
       "title": "The Man I Love",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.8,
+      "imdb_rating": 5.9,
       "genres": [
         "Drama",
         "Fantasy",
@@ -20216,7 +20247,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.4,
       "genres": [
         "Biography",
         "Crime",
