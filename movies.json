@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1384,
-  "updated_at_utc": "2026-12-03T03:13:38+00:00",
+  "updated_at_utc": "2026-12-04T04:34:05+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -14373,7 +14373,7 @@
       "title": "Orwell: 2+2=5",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 6.9,
+      "imdb_rating": 6.8,
       "genres": [
         "Documentary",
         "Biography",
@@ -14931,7 +14931,7 @@
       "title": "Whalefall",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.5,
+      "imdb_rating": 6.4,
       "genres": [
         "Adventure",
         "Drama",
@@ -17174,7 +17174,7 @@
         "Drama",
         "Thriller"
       ],
-      "runtime_minutes": 140,
+      "runtime_minutes": 143,
       "plot": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
       "imdb_url": "https://www.imdb.com/title/tt36408401/"
     },
@@ -17488,7 +17488,7 @@
         "Thriller"
       ],
       "runtime_minutes": 140,
-      "plot": "Follows the confusing firing and rehiring cycle of Sam Altman at OpenAI where the board gained control of the company and removed him, and Altman still returned.",
+      "plot": "When scientists make an AI breakthrough, prominent figures in Silicon Valley race to be a part of their vision, forming OpenAI. As AI becomes more powerful, battle wages over who should control the tech that may alter the fate of humanity.",
       "imdb_url": "https://www.imdb.com/title/tt37171180/"
     },
     {
@@ -17962,7 +17962,7 @@
       "title": "Ghosts: The Possession of Button House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.7,
+      "imdb_rating": 7.6,
       "genres": [
         "Comedy",
         "Fantasy",
@@ -18013,7 +18013,7 @@
         "Thriller"
       ],
       "runtime_minutes": 107,
-      "plot": "Three lighthouse keepers on the remote Flannan Isles obtain a mysterious trunk, leading to their mysterious disappearance.",
+      "plot": "Three lighthouse keepers on the remote Flannan Isles discover a strange trunk, leading to their mysterious disappearance.",
       "imdb_url": "https://www.imdb.com/title/tt4131496/"
     },
     {
