@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1384,
-  "updated_at_utc": "2026-12-04T13:56:43+00:00",
+  "updated_at_utc": "2026-12-04T21:57:19+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -16580,7 +16580,7 @@
       "title": "The Gallerist",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5,
+      "imdb_rating": 5.1,
       "genres": [
         "Comedy",
         "Crime",
@@ -16784,7 +16784,7 @@
         "Drama"
       ],
       "runtime_minutes": 105,
-      "plot": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
+      "plot": "When Henry Focker plans to marry his strong-willed life coach girlfriend Olivia, his father Greg grows suspicious despite the family's warm welcome. His attempts to unmask her spark a rivalry that throws a family weekend into chaos.",
       "imdb_url": "https://www.imdb.com/title/tt34966140/"
     },
     {
@@ -17480,7 +17480,7 @@
       "title": "Artificial",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.1,
+      "imdb_rating": 7.2,
       "genres": [
         "Biography",
         "Comedy",
@@ -20247,7 +20247,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.4,
+      "imdb_rating": 6.3,
       "genres": [
         "Biography",
         "Crime",
