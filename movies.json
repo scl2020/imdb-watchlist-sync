@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1384,
-  "updated_at_utc": "2026-12-04T04:34:05+00:00",
+  "updated_at_utc": "2026-12-04T13:56:43+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -16580,7 +16580,7 @@
       "title": "The Gallerist",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.1,
+      "imdb_rating": 5,
       "genres": [
         "Comedy",
         "Crime",
@@ -17337,7 +17337,7 @@
       "title": "Parallel Tales",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.9,
+      "imdb_rating": 6,
       "genres": [
         "Drama",
         "Mystery",
