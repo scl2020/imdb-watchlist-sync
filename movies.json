@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1384,
-  "updated_at_utc": "2026-12-07T09:04:36+00:00",
+  "count": 1385,
+  "updated_at_utc": "2026-12-07T22:46:49+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -9682,7 +9682,7 @@
       "title": "God's Creatures",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 6,
+      "imdb_rating": 6.1,
       "genres": [
         "Drama"
       ],
@@ -10019,6 +10019,19 @@
       "runtime_minutes": 100,
       "plot": "The relationship between a father and daughter is complicated by the arrival of a handsome young man.",
       "imdb_url": "https://www.imdb.com/title/tt1100048/"
+    },
+    {
+      "imdb_id": "tt11028768",
+      "title": "The People Upstairs",
+      "year": 2020,
+      "type": "Movie",
+      "imdb_rating": 6.6,
+      "genres": [
+        "Comedy"
+      ],
+      "runtime_minutes": 82,
+      "plot": "Two couples explore the complexities of modern day relationships.",
+      "imdb_url": "https://www.imdb.com/title/tt11028768/"
     },
     {
       "imdb_id": "tt11097384",
@@ -17553,21 +17566,6 @@
       "imdb_url": "https://www.imdb.com/title/tt37363222/"
     },
     {
-      "imdb_id": "tt37510326",
-      "title": "The Social Reckoning",
-      "year": 2026,
-      "type": "Movie",
-      "imdb_rating": 6.5,
-      "genres": [
-        "Biography",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime_minutes": 112,
-      "plot": "Follows Frances Haugen, a young Facebook engineer, who enlisted the help of Jeff Horwitz, a Wall Street Journal reporter, to blow the whistle on the social network's most guarded secrets.",
-      "imdb_url": "https://www.imdb.com/title/tt37510326/"
-    },
-    {
       "imdb_id": "tt37522972",
       "title": "The Man I Love",
       "year": 2026,
@@ -17597,6 +17595,20 @@
       "runtime_minutes": 157,
       "plot": "Follows a couple with a significant age difference as they navigate their romantic relationship.",
       "imdb_url": "https://www.imdb.com/title/tt37535100/"
+    },
+    {
+      "imdb_id": "tt3754940",
+      "title": "Truman",
+      "year": 2015,
+      "type": "Movie",
+      "imdb_rating": 7.3,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime_minutes": 108,
+      "plot": "Julián receives an unexpected visit from his friend Tomás, who lives in Canada. The two men, accompanied by Julián's faithful dog, Truman, will share emotional and surprising moments prompted by Julián's complicated situation.",
+      "imdb_url": "https://www.imdb.com/title/tt3754940/"
     },
     {
       "imdb_id": "tt37764737",
@@ -18051,7 +18063,7 @@
       "title": "Everytime",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.1,
       "genres": [
         "Drama"
       ],
@@ -18129,6 +18141,7 @@
       "imdb_rating": 6.4,
       "genres": [
         "Comedy",
+        "Crime",
         "Drama",
         "Thriller"
       ],
@@ -20248,7 +20261,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.5,
+      "imdb_rating": 6.4,
       "genres": [
         "Biography",
         "Crime",
