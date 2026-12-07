@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1385,
-  "updated_at_utc": "2026-12-06T18:47:02+00:00",
+  "count": 1384,
+  "updated_at_utc": "2026-12-07T00:43:10+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -3267,7 +3267,7 @@
       "title": "Paris, Texas",
       "year": 1984,
       "type": "Movie",
-      "imdb_rating": 8.1,
+      "imdb_rating": 8,
       "genres": [
         "Drama"
       ],
@@ -13538,7 +13538,7 @@
       "title": "Skinamarink",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 4.7,
+      "imdb_rating": 4.6,
       "genres": [
         "Horror",
         "Mystery"
@@ -14943,21 +14943,6 @@
       "imdb_url": "https://www.imdb.com/title/tt2852458/"
     },
     {
-      "imdb_id": "tt28535715",
-      "title": "Whalefall",
-      "year": 2026,
-      "type": "Movie",
-      "imdb_rating": 6.4,
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime_minutes": 105,
-      "plot": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
-      "imdb_url": "https://www.imdb.com/title/tt28535715/"
-    },
-    {
       "imdb_id": "tt28569819",
       "title": "Griffin in Summer",
       "year": 2024,
@@ -15406,7 +15391,7 @@
       "title": "Fall 2: Deadpoint",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.3,
+      "imdb_rating": 5.2,
       "genres": [
         "Adventure",
         "Drama",
@@ -17648,7 +17633,7 @@
       "title": "Possible Love",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.6,
+      "imdb_rating": 7.5,
       "genres": [
         "Drama",
         "Romance"
