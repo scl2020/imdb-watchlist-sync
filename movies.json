@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1385,
-  "updated_at_utc": "2026-12-07T22:46:49+00:00",
+  "updated_at_utc": "2026-12-08T07:55:11+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -13383,7 +13383,7 @@
       "title": "Wildwood",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 8.6,
+      "imdb_rating": 8.5,
       "genres": [
         "Animation",
         "Adventure",
@@ -15125,7 +15125,7 @@
       "title": "Little Amélie or the Character of Rain",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 7.6,
+      "imdb_rating": 7.5,
       "genres": [
         "Animation",
         "Drama",
