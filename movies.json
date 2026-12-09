@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1385,
-  "updated_at_utc": "2026-12-09T04:53:19+00:00",
+  "count": 1386,
+  "updated_at_utc": "2026-12-09T18:50:47+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -16594,13 +16594,13 @@
       "title": "The Gallerist",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.4,
+      "imdb_rating": 5.5,
       "genres": [
         "Comedy",
         "Crime",
         "Thriller"
       ],
-      "runtime_minutes": 94,
+      "runtime_minutes": 89,
       "plot": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
       "imdb_url": "https://www.imdb.com/title/tt34382912/"
     },
@@ -16792,7 +16792,7 @@
       "title": "Focker In-Law",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.4,
+      "imdb_rating": 6.3,
       "genres": [
         "Comedy",
         "Drama"
@@ -17218,7 +17218,7 @@
         "Drama",
         "Music"
       ],
-      "runtime_minutes": 124,
+      "runtime_minutes": 127,
       "plot": "Follows a musician from a family of musicians who returns to Los Angeles. A love letter to the music of the movies and the people who make it.",
       "imdb_url": "https://www.imdb.com/title/tt36415529/"
     },
@@ -17545,6 +17545,7 @@
         "Action",
         "Crime",
         "Horror",
+        "Mystery",
         "Thriller"
       ],
       "runtime_minutes": 90,
@@ -17844,6 +17845,19 @@
       "runtime_minutes": 122,
       "plot": "Haru and Luis love competing in Tokyo's ballroom dance scene, but after tragedy strikes, Haru withdraws into isolation. When friends coax her back to the studio, she develops an infatuation with the new instructor.",
       "imdb_url": "https://www.imdb.com/title/tt39149197/"
+    },
+    {
+      "imdb_id": "tt39151344",
+      "title": "If I Go Will They Miss Me",
+      "year": 2026,
+      "type": "Movie",
+      "imdb_rating": 7.1,
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 91,
+      "plot": "In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.",
+      "imdb_url": "https://www.imdb.com/title/tt39151344/"
     },
     {
       "imdb_id": "tt3917710",
@@ -20269,7 +20283,7 @@
         "History",
         "Thriller"
       ],
-      "runtime_minutes": 120,
+      "runtime_minutes": 106,
       "plot": "The story of the Killing of a President as told by Joseph Giancana, who was with his brother, Sam Giancana during those days. Written by their nephew and told in real time about the underbelly that pulled off this crime.",
       "imdb_url": "https://www.imdb.com/title/tt9219630/"
     },
