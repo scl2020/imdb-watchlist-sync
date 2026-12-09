@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1385,
-  "updated_at_utc": "2026-12-08T20:17:26+00:00",
+  "updated_at_utc": "2026-12-09T04:53:19+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -6583,7 +6583,7 @@
         "Drama"
       ],
       "runtime_minutes": 188,
-      "plot": "An epic mosaic of interrelated characters search for love, forgiveness and meaning in the San Fernando Valley.",
+      "plot": "An epic mosaic of interrelated characters searching for love, forgiveness and meaning in the San Fernando Valley.",
       "imdb_url": "https://www.imdb.com/title/tt0175880/"
     },
     {
@@ -14402,7 +14402,7 @@
       "title": "Orwell: 2+2=5",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 6.8,
+      "imdb_rating": 6.9,
       "genres": [
         "Documentary",
         "Biography",
@@ -17018,7 +17018,7 @@
       "title": "How to Rob a Bank",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.5,
+      "imdb_rating": 6.4,
       "genres": [
         "Action",
         "Comedy",
@@ -18063,7 +18063,7 @@
       "title": "Everytime",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.1,
+      "imdb_rating": 7.2,
       "genres": [
         "Drama"
       ],
