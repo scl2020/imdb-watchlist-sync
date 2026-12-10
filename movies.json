@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1386,
-  "updated_at_utc": "2026-12-09T18:50:47+00:00",
+  "count": 1387,
+  "updated_at_utc": "2026-12-10T07:57:59+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -16225,7 +16225,7 @@
       "title": "In a Violent Nature 2",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.9,
+      "imdb_rating": 5.8,
       "genres": [
         "Horror"
       ],
@@ -16792,7 +16792,7 @@
       "title": "Focker In-Law",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.4,
       "genres": [
         "Comedy",
         "Drama"
@@ -17018,7 +17018,7 @@
       "title": "How to Rob a Bank",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.4,
+      "imdb_rating": 6.3,
       "genres": [
         "Action",
         "Comedy",
@@ -17548,7 +17548,7 @@
         "Mystery",
         "Thriller"
       ],
-      "runtime_minutes": 90,
+      "runtime_minutes": 130,
       "plot": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers. As a state-wide manhunt closes in, he races to uncover the truth--even if the trail leads straight back to him.",
       "imdb_url": "https://www.imdb.com/title/tt37360759/"
     },
@@ -17814,6 +17814,20 @@
       "runtime_minutes": 119,
       "plot": "Stronger is the inspiring real life story of Jeff Bauman, an ordinary man who captured the hearts of his city and the world to become a symbol of hope after surviving the 2013 Boston Marathon bombing.",
       "imdb_url": "https://www.imdb.com/title/tt3881784/"
+    },
+    {
+      "imdb_id": "tt39027146",
+      "title": "The Lonely Woman",
+      "year": 2027,
+      "type": "Movie",
+      "imdb_rating": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime_minutes": null,
+      "plot": "Follows a woman marked by her first love's death in a mountain tunnel who, drawn into the mystery of a new disappearance, finds herself confronting a seductive and terrifying presence buried beneath the town.",
+      "imdb_url": "https://www.imdb.com/title/tt39027146/"
     },
     {
       "imdb_id": "tt39094466",
