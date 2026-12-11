@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1387,
-  "updated_at_utc": "2026-12-10T07:57:59+00:00",
+  "updated_at_utc": "2026-12-11T01:26:42+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -13551,7 +13551,7 @@
       "title": "Skinamarink",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 4.6,
+      "imdb_rating": 4.7,
       "genres": [
         "Horror",
         "Mystery"
@@ -14152,7 +14152,7 @@
       "title": "Rose",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.5,
+      "imdb_rating": 7.4,
       "genres": [
         "Biography",
         "Drama",
@@ -16225,7 +16225,7 @@
       "title": "In a Violent Nature 2",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.8,
+      "imdb_rating": 5.9,
       "genres": [
         "Horror"
       ],
@@ -16792,7 +16792,7 @@
       "title": "Focker In-Law",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.4,
+      "imdb_rating": 6.3,
       "genres": [
         "Comedy",
         "Drama"
@@ -17924,7 +17924,7 @@
       "title": "Jackass: Best and Last",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.1,
       "genres": [
         "Documentary",
         "Comedy"
@@ -19619,7 +19619,7 @@
       "title": "Come True",
       "year": 2020,
       "type": "Movie",
-      "imdb_rating": 5.9,
+      "imdb_rating": 6,
       "genres": [
         "Horror",
         "Sci-Fi"
