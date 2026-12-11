@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1387,
-  "updated_at_utc": "2026-12-11T01:26:42+00:00",
+  "count": 1388,
+  "updated_at_utc": "2026-12-11T17:05:39+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -13235,7 +13235,7 @@
       "title": "Lore",
       "year": 2012,
       "type": "Movie",
-      "imdb_rating": 7,
+      "imdb_rating": 7.1,
       "genres": [
         "Drama",
         "Romance",
@@ -14703,7 +14703,7 @@
       "title": "The Secret Agent",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.1,
       "genres": [
         "Crime",
         "Drama",
@@ -16367,7 +16367,7 @@
       "genres": [
         "Drama"
       ],
-      "runtime_minutes": 135,
+      "runtime_minutes": 136,
       "plot": "An acclaimed Spanish director reunites with his estranged daughter, an unsuccessful actress, to shoot a film. The two need to handle their strained relationship and past issues neither wants to address directly.",
       "imdb_url": "https://www.imdb.com/title/tt33451014/"
     },
@@ -16557,6 +16557,19 @@
       "runtime_minutes": 105,
       "plot": "High school sweethearts reunite years later, forcing them to confront the profound question: can their love withstand the test of time?",
       "imdb_url": "https://www.imdb.com/title/tt34338540/"
+    },
+    {
+      "imdb_id": "tt34346088",
+      "title": "The Land of Nod",
+      "year": 2027,
+      "type": "Movie",
+      "imdb_rating": null,
+      "genres": [
+        "Horror"
+      ],
+      "runtime_minutes": null,
+      "plot": "In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors.",
+      "imdb_url": "https://www.imdb.com/title/tt34346088/"
     },
     {
       "imdb_id": "tt34379051",
@@ -17767,8 +17780,8 @@
       "genres": [
         "Drama"
       ],
-      "runtime_minutes": 120,
-      "plot": "Garance is a young actress but not a star. She manages things as best she can, finding fuel and comfort in alcohol. As she embarks for an eight-year journey of life changes, she drinks more and more. Until death seems to loom.",
+      "runtime_minutes": 115,
+      "plot": "Garance is a talented young actress, but not a star. She makes a living as best she can, finding both fuel and comfort in alcohol. Over eight years of ups and downs, her drinking escalates. Until death begins to loom.",
       "imdb_url": "https://www.imdb.com/title/tt38584405/"
     },
     {
@@ -18091,7 +18104,7 @@
       "title": "Everytime",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.1,
       "genres": [
         "Drama"
       ],
