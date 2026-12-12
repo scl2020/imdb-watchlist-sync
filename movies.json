@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1388,
-  "updated_at_utc": "2026-12-11T17:05:39+00:00",
+  "updated_at_utc": "2026-12-12T08:43:16+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -11641,7 +11641,7 @@
       "title": "Klara and the Sun",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.2,
       "genres": [
         "Drama",
         "Sci-Fi"
@@ -14152,7 +14152,7 @@
       "title": "Rose",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.5,
       "genres": [
         "Biography",
         "Drama",
@@ -16567,7 +16567,7 @@
       "genres": [
         "Horror"
       ],
-      "runtime_minutes": null,
+      "runtime_minutes": 94,
       "plot": "In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors.",
       "imdb_url": "https://www.imdb.com/title/tt34346088/"
     },
@@ -17407,7 +17407,7 @@
       "title": "All of a Sudden",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.9,
+      "imdb_rating": 7.8,
       "genres": [
         "Drama"
       ],
@@ -17838,7 +17838,7 @@
         "Horror",
         "Thriller"
       ],
-      "runtime_minutes": null,
+      "runtime_minutes": 89,
       "plot": "Follows a woman marked by her first love's death in a mountain tunnel who, drawn into the mystery of a new disappearance, finds herself confronting a seductive and terrifying presence buried beneath the town.",
       "imdb_url": "https://www.imdb.com/title/tt39027146/"
     },
@@ -19632,7 +19632,7 @@
       "title": "Come True",
       "year": 2020,
       "type": "Movie",
-      "imdb_rating": 6,
+      "imdb_rating": 5.9,
       "genres": [
         "Horror",
         "Sci-Fi"
@@ -20302,7 +20302,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.2,
       "genres": [
         "Biography",
         "Crime",
