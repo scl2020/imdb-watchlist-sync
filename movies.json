@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1388,
-  "updated_at_utc": "2026-12-12T08:43:16+00:00",
+  "count": 1389,
+  "updated_at_utc": "2026-12-13T00:39:07+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -14152,7 +14152,7 @@
       "title": "Rose",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.5,
+      "imdb_rating": 7.4,
       "genres": [
         "Biography",
         "Drama",
@@ -14777,7 +14777,7 @@
       "title": "Bitter Christmas",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.2,
       "genres": [
         "Comedy",
         "Drama"
@@ -16127,6 +16127,20 @@
       "imdb_url": "https://www.imdb.com/title/tt32649961/"
     },
     {
+      "imdb_id": "tt32659463",
+      "title": "Spaceballs: The New One",
+      "year": 2027,
+      "type": "Movie",
+      "imdb_rating": null,
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "runtime_minutes": null,
+      "plot": "Dark Helmet returns to threaten the galaxy decades later. With Lone Starr missing and the Schwartz weakening, Queen Vespa's son Prince Starburst and his advisor must locate the original heroes before learning some threats can't be fought.",
+      "imdb_url": "https://www.imdb.com/title/tt32659463/"
+    },
+    {
       "imdb_id": "tt32768323",
       "title": "The Assessment",
       "year": 2024,
@@ -16510,7 +16524,7 @@
         "Sci-Fi"
       ],
       "runtime_minutes": 109,
-      "plot": "A young man in a personal tailspin flees from US to Italy, where he sparks up a romance with a woman harboring a dark, primordial secret.",
+      "plot": "A young man in a personal tailspin flees from the US to Italy, where he sparks up a romance with a woman harboring a dark, primordial secret.",
       "imdb_url": "https://www.imdb.com/title/tt3395184/"
     },
     {
@@ -17420,7 +17434,7 @@
       "title": "Just an Illusion",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.3,
+      "imdb_rating": 7.2,
       "genres": [
         "Comedy",
         "Drama"
