@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1390,
-  "updated_at_utc": "2026-12-13T13:56:29+00:00",
+  "updated_at_utc": "2026-12-14T04:59:19+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -3154,7 +3154,7 @@
         "Thriller"
       ],
       "runtime_minutes": 99,
-      "plot": "The owner of a seedy small-town Texas bar discovers that one of his employees is having an affair with his wife. A chaotic chain of misunderstandings, lies, and mischief ensues after he devises a plot to have them murdered.",
+      "plot": "A wealthy saloonkeeper's wife, trapped in an intolerable marriage, falls for a handsome bartender, igniting a deadly chain of events.",
       "imdb_url": "https://www.imdb.com/title/tt0086979/"
     },
     {
@@ -15141,7 +15141,7 @@
       "title": "Little Amélie or the Character of Rain",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 7.5,
+      "imdb_rating": 7.6,
       "genres": [
         "Animation",
         "Drama",
@@ -16175,7 +16175,7 @@
       "title": "Tiny Fugitives",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.1,
+      "imdb_rating": 5.2,
       "genres": [
         "Comedy"
       ],
@@ -19663,7 +19663,7 @@
       "title": "Come True",
       "year": 2020,
       "type": "Movie",
-      "imdb_rating": 5.9,
+      "imdb_rating": 6,
       "genres": [
         "Horror",
         "Sci-Fi"
@@ -20333,7 +20333,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.1,
       "genres": [
         "Biography",
         "Crime",
