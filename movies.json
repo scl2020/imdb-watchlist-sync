@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1390,
-  "updated_at_utc": "2026-12-14T04:59:19+00:00",
+  "count": 1391,
+  "updated_at_utc": "2026-12-14T22:20:48+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -10289,6 +10289,21 @@
       "imdb_url": "https://www.imdb.com/title/tt1132620/"
     },
     {
+      "imdb_id": "tt1135503",
+      "title": "Julie & Julia",
+      "year": 2009,
+      "type": "Movie",
+      "imdb_rating": 7,
+      "genres": [
+        "Biography",
+        "Drama",
+        "Romance"
+      ],
+      "runtime_minutes": 123,
+      "plot": "Julie Powell, a young blogger, is determined to emulate Julia Child's cooking techniques. Though separated by time, the two women share a common passion for food that intertwines their lives.",
+      "imdb_url": "https://www.imdb.com/title/tt1135503/"
+    },
+    {
       "imdb_id": "tt11388990",
       "title": "I Carry You with Me",
       "year": 2020,
@@ -13383,7 +13398,7 @@
       "title": "Wildwood",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 8.5,
+      "imdb_rating": 8.4,
       "genres": [
         "Animation",
         "Adventure",
@@ -15420,7 +15435,7 @@
       "title": "Fall 2: Deadpoint",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.2,
+      "imdb_rating": 5.3,
       "genres": [
         "Adventure",
         "Drama",
@@ -16050,7 +16065,7 @@
         "War"
       ],
       "runtime_minutes": 100,
-      "plot": "In the tense 72 hours before D-Day, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice--launch the most dangerous seaborne invasion in history or risk losing the war altogether.",
+      "plot": "In the tense 72 hours before D-Day, General Dwight D. Eisenhower and Group Captain James Stagg face an impossible choice--launch the most dangerous seaborne invasion in history or risk losing the war altogether.",
       "imdb_url": "https://www.imdb.com/title/tt32547691/"
     },
     {
@@ -17107,7 +17122,7 @@
       "title": "La Gradiva",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.5,
+      "imdb_rating": 7.4,
       "genres": [
         "Drama"
       ],
@@ -17711,7 +17726,7 @@
         "Thriller"
       ],
       "runtime_minutes": 116,
-      "plot": "In 1969, as rising media tycoon acquires the daily newspaper \"The Sun,\" his partnership with editor Larry Lamb turns the paper into Britain's most influential tabloid.",
+      "plot": "In 1969, as a rising media tycoon acquires the daily newspaper \"The Sun,\" his partnership with editor Larry Lamb turns the paper into Britain's most influential tabloid.",
       "imdb_url": "https://www.imdb.com/title/tt37967547/"
     },
     {
@@ -18140,7 +18155,7 @@
         "Drama"
       ],
       "runtime_minutes": 119,
-      "plot": "Follows a mother, her daughter, and a teenage boy blamed for a tragic death as they travel to Tenerife together, confronting grief, blame, and forgiveness on a family holiday that never happened.",
+      "plot": "A mother, her daughter, and a teenage boy blamed for a tragic death travel to Tenerife together, confronting grief, blame, and forgiveness on a family holiday that never happened.",
       "imdb_url": "https://www.imdb.com/title/tt41592057/"
     },
     {
