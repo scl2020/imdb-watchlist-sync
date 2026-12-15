@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1391,
-  "updated_at_utc": "2026-12-14T22:20:48+00:00",
+  "updated_at_utc": "2026-12-15T16:06:35+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -14808,7 +14808,7 @@
       "title": "Bitter Christmas",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.3,
       "genres": [
         "Comedy",
         "Drama"
@@ -16283,7 +16283,7 @@
       "title": "River",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.8,
+      "imdb_rating": 6.9,
       "genres": [
         "Drama",
         "Horror",
@@ -17122,7 +17122,7 @@
       "title": "La Gradiva",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.5,
       "genres": [
         "Drama"
       ],
