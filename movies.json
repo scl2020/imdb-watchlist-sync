@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1391,
-  "updated_at_utc": "2026-12-15T16:06:35+00:00",
+  "updated_at_utc": "2026-12-16T07:41:36+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -4045,7 +4045,7 @@
         "Comedy",
         "Sport"
       ],
-      "runtime_minutes": 107,
+      "runtime_minutes": 106,
       "plot": "The new owner of the Cleveland Indians puts together a purposely horrible team so they'll lose and she can move the team. But when the plot is uncovered, they start winning just to spite her.",
       "imdb_url": "https://www.imdb.com/title/tt0097815/"
     },
@@ -13250,7 +13250,7 @@
       "title": "Lore",
       "year": 2012,
       "type": "Movie",
-      "imdb_rating": 7.1,
+      "imdb_rating": 7,
       "genres": [
         "Drama",
         "Romance",
@@ -15522,7 +15522,7 @@
       "title": "Dune: Part Three",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": null,
+      "imdb_rating": 7.9,
       "genres": [
         "Action",
         "Adventure",
@@ -16721,7 +16721,7 @@
         "War"
       ],
       "runtime_minutes": 141,
-      "plot": "One of China's biggest stars, Shen Teng, leads the acclaimed international box office sensation about a chef who transforms a struggling restaurant into a refuge and risks everything to protect his community when war engulfs the city.",
+      "plot": "A Chinese chef and a restaurant manager build a thriving business in the Middle East. When war breaks out, their restaurant becomes a refuge, forcing them to risk everything to protect their newfound community.",
       "imdb_url": "https://www.imdb.com/title/tt34386754/"
     },
     {
@@ -17076,7 +17076,7 @@
       "title": "How to Rob a Bank",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.2,
       "genres": [
         "Action",
         "Comedy",
@@ -17301,7 +17301,7 @@
       "title": "The Only Living Pickpocket in New York",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.3,
+      "imdb_rating": 7.2,
       "genres": [
         "Crime",
         "Drama",
@@ -17794,7 +17794,7 @@
       "title": "Play House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.6,
+      "imdb_rating": 6.7,
       "genres": [
         "Horror"
       ],
@@ -17906,7 +17906,7 @@
       "title": "Ha-Chan, Shake Your Booty!",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7,
+      "imdb_rating": 6.9,
       "genres": [
         "Comedy",
         "Drama",
@@ -17972,7 +17972,8 @@
       "type": "Movie",
       "imdb_rating": 6.7,
       "genres": [
-        "Drama"
+        "Drama",
+        "Romance"
       ],
       "runtime_minutes": 98,
       "plot": "Gabrielle, a fifty-year-old surgeon, is questioning herself about love, desire, aging, all against the backdrop of a hospital crisis, when a novelist arrives to watch her work for a book she's writing.",
