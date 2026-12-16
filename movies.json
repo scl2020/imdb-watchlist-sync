@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1391,
-  "updated_at_utc": "2026-12-16T07:41:36+00:00",
+  "updated_at_utc": "2026-12-16T18:27:05+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -15522,7 +15522,7 @@
       "title": "Dune: Part Three",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.9,
+      "imdb_rating": 8,
       "genres": [
         "Action",
         "Adventure",
@@ -17544,7 +17544,7 @@
         "Drama",
         "Thriller"
       ],
-      "runtime_minutes": 141,
+      "runtime_minutes": 142,
       "plot": "A high-powered executive's meticulously controlled existence unravels when professional crises, global chaos, and marital betrayal converge, pushing him toward a dangerous breaking point.",
       "imdb_url": "https://www.imdb.com/title/tt37118301/"
     },
@@ -17553,7 +17553,7 @@
       "title": "Artificial",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.1,
+      "imdb_rating": 7.2,
       "genres": [
         "Biography",
         "Comedy",
