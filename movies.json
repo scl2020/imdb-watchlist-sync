@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1392,
-  "updated_at_utc": "2026-12-17T13:43:15+00:00",
+  "updated_at_utc": "2026-12-17T18:42:30+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -9724,7 +9724,7 @@
       "title": "Beware Boiúna",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.6,
+      "imdb_rating": 5.5,
       "genres": [
         "Action",
         "Horror",
@@ -17320,7 +17320,7 @@
       "title": "The Only Living Pickpocket in New York",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.1,
       "genres": [
         "Crime",
         "Drama",
@@ -17813,7 +17813,7 @@
       "title": "Play House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.8,
+      "imdb_rating": 6.9,
       "genres": [
         "Horror"
       ],
@@ -19151,7 +19151,7 @@
       "title": "Kill Bill: The Whole Bloody Affair",
       "year": 2004,
       "type": "Movie",
-      "imdb_rating": 8.7,
+      "imdb_rating": 8.6,
       "genres": [
         "Action",
         "Crime",
