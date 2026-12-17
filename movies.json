@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1391,
-  "updated_at_utc": "2026-12-17T06:33:49+00:00",
+  "count": 1392,
+  "updated_at_utc": "2026-12-17T13:43:15+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -11392,7 +11392,7 @@
       "title": "Mouse",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.9,
+      "imdb_rating": 7.8,
       "genres": [
         "Comedy",
         "Drama"
@@ -16995,6 +16995,24 @@
       "imdb_url": "https://www.imdb.com/title/tt35514120/"
     },
     {
+      "imdb_id": "tt35521200",
+      "title": "Two Prosecutors",
+      "year": 2025,
+      "type": "Movie",
+      "imdb_rating": 7,
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama",
+        "History",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime_minutes": 118,
+      "plot": "In the USSR in 1937, a newly appointed prosecutor discovers an undestroyed letter from a prisoner that reveals corruption in the secret police, the NKVD. His search for the truth becomes dangerous.",
+      "imdb_url": "https://www.imdb.com/title/tt35521200/"
+    },
+    {
       "imdb_id": "tt35522483",
       "title": "Nirvanna the Band the Show the Movie",
       "year": 2025,
@@ -17286,7 +17304,7 @@
       "title": "Magellan",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.1,
       "genres": [
         "Adventure",
         "Biography",
@@ -17631,7 +17649,7 @@
       "title": "The Man I Love",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.8,
+      "imdb_rating": null,
       "genres": [
         "Drama",
         "Fantasy",
