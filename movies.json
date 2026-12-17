@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1392,
-  "updated_at_utc": "2026-12-17T18:42:30+00:00",
+  "updated_at_utc": "2026-12-17T22:35:09+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -13566,7 +13566,7 @@
       "title": "Skinamarink",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 4.7,
+      "imdb_rating": 4.6,
       "genres": [
         "Horror",
         "Mystery"
@@ -16002,7 +16002,7 @@
         "Horror",
         "Thriller"
       ],
-      "runtime_minutes": null,
+      "runtime_minutes": 120,
       "plot": "A New York detective is drawn back into the world of satanic serial killers after a case she thought was behind her resurfaces.",
       "imdb_url": "https://www.imdb.com/title/tt32492552/"
     },
@@ -18082,7 +18082,7 @@
       "title": "Ghosts: The Possession of Button House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.5,
+      "imdb_rating": 7.4,
       "genres": [
         "Comedy",
         "Fantasy",
