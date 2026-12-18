@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1399,
-  "updated_at_utc": "2026-12-18T19:04:19+00:00",
+  "updated_at_utc": "2026-12-18T22:43:07+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -20487,7 +20487,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.1,
       "genres": [
         "Biography",
         "Crime",
