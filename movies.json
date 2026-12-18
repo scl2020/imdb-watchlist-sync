@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1399,
-  "updated_at_utc": "2026-12-18T07:22:22+00:00",
+  "updated_at_utc": "2026-12-18T14:20:12+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -11780,7 +11780,7 @@
         "Adventure",
         "Thriller"
       ],
-      "runtime_minutes": 120,
+      "runtime_minutes": 100,
       "plot": "A mountain guide and his daughter's alpine climbing business in the Italian Alps faces a tragic event, forcing them to confront and overcome adversity as dangerous foes emerge, unleashing chaos.",
       "imdb_url": "https://www.imdb.com/title/tt1441251/"
     },
@@ -14863,7 +14863,7 @@
       "title": "Bitter Christmas",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.2,
       "genres": [
         "Comedy",
         "Drama"
@@ -17970,7 +17970,7 @@
       "title": "Batman Knightfall Part 2: Knightquest",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.3,
       "genres": [
         "Animation",
         "Adventure",
