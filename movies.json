@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1399,
-  "updated_at_utc": "2026-12-18T14:20:12+00:00",
+  "updated_at_utc": "2026-12-18T19:04:19+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -17376,7 +17376,7 @@
       "title": "Magellan",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 6.1,
+      "imdb_rating": 6.2,
       "genres": [
         "Adventure",
         "Biography",
@@ -17650,7 +17650,7 @@
         "Thriller"
       ],
       "runtime_minutes": 142,
-      "plot": "A high-powered executive's meticulously controlled existence unravels when professional crises, global chaos, and marital betrayal converge, pushing him toward a dangerous breaking point.",
+      "plot": "Russia, 2022. As staff flee mobilization, a businessman ordered to send 14 employees to the front learns his wife is cheating. His tightly controlled life cracks, and so does he.",
       "imdb_url": "https://www.imdb.com/title/tt37118301/"
     },
     {
@@ -17899,7 +17899,7 @@
       "title": "Play House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7,
+      "imdb_rating": 7.1,
       "genres": [
         "Horror"
       ],
