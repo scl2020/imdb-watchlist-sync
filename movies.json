@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1399,
-  "updated_at_utc": "2026-12-18T22:43:07+00:00",
+  "count": 1398,
+  "updated_at_utc": "2026-12-19T01:44:35+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -13582,7 +13582,7 @@
       "title": "Skinamarink",
       "year": 2022,
       "type": "Movie",
-      "imdb_rating": 4.7,
+      "imdb_rating": 4.6,
       "genres": [
         "Horror",
         "Mystery"
@@ -16303,7 +16303,7 @@
       "title": "Familiar Touch",
       "year": 2024,
       "type": "Movie",
-      "imdb_rating": 7,
+      "imdb_rating": 7.1,
       "genres": [
         "Drama"
       ],
@@ -17388,21 +17388,6 @@
       "imdb_url": "https://www.imdb.com/title/tt36456563/"
     },
     {
-      "imdb_id": "tt36482679",
-      "title": "The Only Living Pickpocket in New York",
-      "year": 2026,
-      "type": "Movie",
-      "imdb_rating": 7.1,
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime_minutes": 88,
-      "plot": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
-      "imdb_url": "https://www.imdb.com/title/tt36482679/"
-    },
-    {
       "imdb_id": "tt36580119",
       "title": "The President's Cake",
       "year": 2025,
@@ -17696,7 +17681,7 @@
         "History"
       ],
       "runtime_minutes": 82,
-      "plot": "At the height of the Cold War, Fatherland centers on the relationship between the writer Thomas Mann and his daughter Erika—actress, writer and rally driver—as they embark on a road trip in a black Buick cruiser across a Germany in ruins.",
+      "plot": "At the height of the Cold War, Fatherland centers on the relationship between writer Thomas Mann and his daughter Erika—actress, writer, and rally driver—as they embark on a road trip in a black Buick cruiser across a Germany in ruins.",
       "imdb_url": "https://www.imdb.com/title/tt37304295/"
     },
     {
@@ -17899,7 +17884,7 @@
       "title": "Play House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.1,
+      "imdb_rating": 7.2,
       "genres": [
         "Horror"
       ],
