@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1399,
-  "updated_at_utc": "2026-12-19T20:36:25+00:00",
+  "count": 1398,
+  "updated_at_utc": "2026-12-19T23:29:59+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -15588,20 +15588,6 @@
       "runtime_minutes": 150,
       "plot": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
       "imdb_url": "https://www.imdb.com/title/tt31378509/"
-    },
-    {
-      "imdb_id": "tt31450459",
-      "title": "Digger",
-      "year": 2026,
-      "type": "Movie",
-      "imdb_rating": 7.5,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime_minutes": 128,
-      "plot": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "imdb_url": "https://www.imdb.com/title/tt31450459/"
     },
     {
       "imdb_id": "tt3153634",
