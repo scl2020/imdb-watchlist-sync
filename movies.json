@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1398,
-  "updated_at_utc": "2026-12-19T17:42:44+00:00",
+  "count": 1399,
+  "updated_at_utc": "2026-12-19T20:36:25+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -15211,7 +15211,7 @@
       "title": "Little Amélie or the Character of Rain",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 7.6,
+      "imdb_rating": 7.5,
       "genres": [
         "Animation",
         "Drama",
@@ -17998,6 +17998,19 @@
       "imdb_url": "https://www.imdb.com/title/tt38973703/"
     },
     {
+      "imdb_id": "tt38980819",
+      "title": "The Friend's House Is Here",
+      "year": 2026,
+      "type": "Movie",
+      "imdb_rating": 7,
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 97,
+      "plot": "Two women in Tehran's underground art scene create a haven of freedom and sisterhood until their circle is discovered, forcing them to struggle for each other's survival.",
+      "imdb_url": "https://www.imdb.com/title/tt38980819/"
+    },
+    {
       "imdb_id": "tt39027146",
       "title": "The Lonely Woman",
       "year": 2027,
@@ -20472,7 +20485,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.1,
       "genres": [
         "Biography",
         "Crime",
