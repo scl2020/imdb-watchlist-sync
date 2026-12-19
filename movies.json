@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1398,
-  "updated_at_utc": "2026-12-19T13:08:02+00:00",
+  "updated_at_utc": "2026-12-19T17:42:44+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -17376,7 +17376,7 @@
       "title": "Magellan",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.1,
       "genres": [
         "Adventure",
         "Biography",
@@ -19802,7 +19802,7 @@
       "title": "Come True",
       "year": 2020,
       "type": "Movie",
-      "imdb_rating": 5.9,
+      "imdb_rating": 6,
       "genres": [
         "Horror",
         "Sci-Fi"
@@ -20472,7 +20472,7 @@
       "title": "November 1963",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.1,
+      "imdb_rating": 6.2,
       "genres": [
         "Biography",
         "Crime",
