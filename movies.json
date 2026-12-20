@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1398,
-  "updated_at_utc": "2026-12-19T23:29:59+00:00",
+  "updated_at_utc": "2026-12-20T02:18:45+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -2808,7 +2808,7 @@
         "Adventure"
       ],
       "runtime_minutes": 115,
-      "plot": "In 1936, archaeologist Indiana Jones races to find the Ark of the Covenant before the Nazis can seize it and harness its legendary power.",
+      "plot": "In 1936, an adventurous archaeologist Indiana Jones races Nazi forces across continents to recover a biblical relic, the Ark of the Covenant, enlisting an estranged former lover whose knowledge could determine whether he reaches it first.",
       "imdb_url": "https://www.imdb.com/title/tt0082971/"
     },
     {
