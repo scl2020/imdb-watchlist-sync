@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1400,
-  "updated_at_utc": "2026-12-21T07:49:06+00:00",
+  "updated_at_utc": "2026-12-21T17:18:00+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -2694,7 +2694,7 @@
         "Horror"
       ],
       "runtime_minutes": 125,
-      "plot": "A woman is tormented by an invisible being.",
+      "plot": "A single mother raising 3 children in Los Angeles faces repeated assaults by an invisible presence, while a skeptical psychiatrist and a team of paranormal investigators disagree over the cause of her increasingly dangerous experiences.",
       "imdb_url": "https://www.imdb.com/title/tt0082334/"
     },
     {
@@ -16269,7 +16269,7 @@
       "title": "Tiny Fugitives",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.2,
+      "imdb_rating": 5.1,
       "genres": [
         "Comedy"
       ],
@@ -16349,7 +16349,7 @@
       "title": "In a Violent Nature 2",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.9,
+      "imdb_rating": 5.8,
       "genres": [
         "Horror"
       ],
@@ -17219,7 +17219,7 @@
       "title": "La Gradiva",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.5,
+      "imdb_rating": 7.4,
       "genres": [
         "Drama"
       ],
@@ -17382,7 +17382,7 @@
       "title": "Magellan",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 6.2,
+      "imdb_rating": 6.1,
       "genres": [
         "Adventure",
         "Biography",
@@ -17562,7 +17562,7 @@
       "title": "A Simple Soldier",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.3,
       "genres": [
         "Documentary",
         "War"
