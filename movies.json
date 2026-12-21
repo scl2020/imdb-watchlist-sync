@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1398,
-  "updated_at_utc": "2026-12-20T22:16:17+00:00",
+  "updated_at_utc": "2026-12-21T01:22:23+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -10657,7 +10657,7 @@
       "title": "I Play Rocky",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 8.2,
+      "imdb_rating": 8.1,
       "genres": [
         "Biography",
         "Comedy",
@@ -17199,7 +17199,7 @@
       "title": "La Gradiva",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.5,
+      "imdb_rating": 7.4,
       "genres": [
         "Drama"
       ],
