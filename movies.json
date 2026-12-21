@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1398,
-  "updated_at_utc": "2026-12-21T01:22:23+00:00",
+  "count": 1400,
+  "updated_at_utc": "2026-12-21T07:49:06+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -12888,6 +12888,26 @@
       "imdb_url": "https://www.imdb.com/title/tt18257464/"
     },
     {
+      "imdb_id": "tt18270542",
+      "title": "Ray Gunn",
+      "year": 2026,
+      "type": "Movie",
+      "imdb_rating": 7.5,
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Family",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "runtime_minutes": 119,
+      "plot": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "imdb_url": "https://www.imdb.com/title/tt18270542/"
+    },
+    {
       "imdb_id": "tt1827487",
       "title": "Once Upon a Time in Anatolia",
       "year": 2011,
@@ -15577,7 +15597,7 @@
       "title": "Dune: Part Three",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.9,
+      "imdb_rating": 7.8,
       "genres": [
         "Action",
         "Adventure",
@@ -17199,7 +17219,7 @@
       "title": "La Gradiva",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.5,
       "genres": [
         "Drama"
       ],
@@ -17542,7 +17562,7 @@
       "title": "A Simple Soldier",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 7.3,
+      "imdb_rating": 7.2,
       "genres": [
         "Documentary",
         "War"
@@ -17594,6 +17614,19 @@
       "runtime_minutes": 102,
       "plot": "On a remote Scottish isle, siblings Isla and Sandy hunt birds and talk to mythical beings while fighting off outsiders. Their lives change when Daniel, an awkward official, arrives to relocate them.",
       "imdb_url": "https://www.imdb.com/title/tt36980182/"
+    },
+    {
+      "imdb_id": "tt36981462",
+      "title": "Union County",
+      "year": 2026,
+      "type": "Movie",
+      "imdb_rating": 6.4,
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 97,
+      "plot": "Assigned to a county-mandated drug court program, Cody Parsons embarks on the tenuous journey toward recovery amidst the opioid epidemic in rural Ohio.",
+      "imdb_url": "https://www.imdb.com/title/tt36981462/"
     },
     {
       "imdb_id": "tt37020296",
@@ -17870,7 +17903,7 @@
       "title": "Play House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.3,
       "genres": [
         "Horror"
       ],
