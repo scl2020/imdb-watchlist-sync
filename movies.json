@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1400,
-  "updated_at_utc": "2026-12-21T17:18:00+00:00",
+  "updated_at_utc": "2026-12-21T23:40:33+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -3170,7 +3170,7 @@
         "Thriller"
       ],
       "runtime_minutes": 114,
-      "plot": "A struggling actor house-sits a luxurious home and becomes obsessed with a beautiful neighbor, and gets entangled in voyeurism, murder, and Hollywood intrigue.",
+      "plot": "Jake Scully, a struggling, claustrophobic actor house-sitting a glass-walled Hollywood Hills home, watches his neighbor, Gloria, dance nightly through a telescope. He becomes the perfect witness when his voyeurism reveals a staged murder.",
       "imdb_url": "https://www.imdb.com/title/tt0086984/"
     },
     {
@@ -13571,7 +13571,7 @@
       "title": "The Dreamed Adventure",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.5,
+      "imdb_rating": 6.4,
       "genres": [
         "Action",
         "Adventure",
