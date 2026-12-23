@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1400,
-  "updated_at_utc": "2026-12-23T12:44:41+00:00",
+  "updated_at_utc": "2026-12-23T19:21:35+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -8089,7 +8089,7 @@
       "title": "Synecdoche, New York",
       "year": 2008,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.5,
       "genres": [
         "Drama"
       ],
@@ -17412,7 +17412,7 @@
       "title": "Forgotten Island",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.3,
       "genres": [
         "Animation",
         "Action",
