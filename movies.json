@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1400,
-  "updated_at_utc": "2026-12-23T23:47:17+00:00",
+  "updated_at_utc": "2026-12-24T10:58:25+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -12980,6 +12980,21 @@
       "imdb_url": "https://www.imdb.com/title/tt18394190/"
     },
     {
+      "imdb_id": "tt18550140",
+      "title": "Holy Spider",
+      "year": 2022,
+      "type": "Movie",
+      "imdb_rating": 7.3,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime_minutes": 118,
+      "plot": "A journalist descends into the dark underbelly of the Iranian holy city of Mashhad as she investigates the serial killings of sex workers by the so called \"Spider Killer\", who believes he is cleansing the streets of sinners.",
+      "imdb_url": "https://www.imdb.com/title/tt18550140/"
+    },
+    {
       "imdb_id": "tt18550182",
       "title": "R.M.N.",
       "year": 2022,
@@ -17838,20 +17853,6 @@
       "runtime_minutes": 116,
       "plot": "In 1969, as a rising media tycoon acquires the daily newspaper \"The Sun,\" his partnership with editor Larry Lamb turns the paper into Britain's most influential tabloid.",
       "imdb_url": "https://www.imdb.com/title/tt37967547/"
-    },
-    {
-      "imdb_id": "tt38058097",
-      "title": "Club Kid",
-      "year": 2026,
-      "type": "Movie",
-      "imdb_rating": 8,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime_minutes": 121,
-      "plot": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "imdb_url": "https://www.imdb.com/title/tt38058097/"
     },
     {
       "imdb_id": "tt3833480",
