@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1400,
-  "updated_at_utc": "2026-12-25T02:39:34+00:00",
+  "updated_at_utc": "2026-12-25T09:34:27+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -11409,7 +11409,7 @@
       "title": "Mouse",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.6,
+      "imdb_rating": 7.5,
       "genres": [
         "Comedy",
         "Drama"
@@ -17079,7 +17079,7 @@
       "title": "Werwulf",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.7,
+      "imdb_rating": 7.6,
       "genres": [
         "Horror",
         "Thriller"
@@ -17607,7 +17607,7 @@
       "title": "The Devil's Mouth",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 4.6,
+      "imdb_rating": 4.7,
       "genres": [
         "Horror",
         "Thriller"
