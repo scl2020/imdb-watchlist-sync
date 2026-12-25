@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1400,
-  "updated_at_utc": "2026-12-24T17:39:33+00:00",
+  "updated_at_utc": "2026-12-25T02:39:34+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -14758,7 +14758,7 @@
         "Thriller",
         "War"
       ],
-      "runtime_minutes": 100,
+      "runtime_minutes": 106,
       "plot": "Yuri Orlov, the world's most famous arms dealer, discovers that he has a son, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts, triggering a father-son rivalry.",
       "imdb_url": "https://www.imdb.com/title/tt27706987/"
     },
@@ -17079,7 +17079,7 @@
       "title": "Werwulf",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": null,
+      "imdb_rating": 7.7,
       "genres": [
         "Horror",
         "Thriller"
@@ -17324,7 +17324,7 @@
       "title": "Pretty Babies",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.1,
+      "imdb_rating": 5.9,
       "genres": [
         "Drama"
       ],
