@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1401,
-  "updated_at_utc": "2026-12-26T14:51:14+00:00",
+  "updated_at_utc": "2026-12-26T19:11:42+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -13600,7 +13600,7 @@
       "title": "The Dreamed Adventure",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.4,
+      "imdb_rating": 6.5,
       "genres": [
         "Action",
         "Adventure",
