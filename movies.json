@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1400,
-  "updated_at_utc": "2026-12-25T21:41:51+00:00",
+  "count": 1401,
+  "updated_at_utc": "2026-12-26T01:51:43+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -2352,6 +2352,19 @@
       "runtime_minutes": 83,
       "plot": "The daily programming of a fictional local TV channel presented as a series of highly irreverent skits.",
       "imdb_url": "https://www.imdb.com/title/tt0076257/"
+    },
+    {
+      "imdb_id": "tt0076263",
+      "title": "Killer of Sheep",
+      "year": 1978,
+      "type": "Movie",
+      "imdb_rating": 7.2,
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 80,
+      "plot": "Set in the Watts area of Los Angeles, a slaughterhouse worker must suspend his emotions to continue working at a job he finds repugnant, and then he finds he has little sensitivity for the family he works so hard to support.",
+      "imdb_url": "https://www.imdb.com/title/tt0076263/"
     },
     {
       "imdb_id": "tt0076723",
@@ -15962,7 +15975,7 @@
       "title": "Sacrifice",
       "year": 2025,
       "type": "Movie",
-      "imdb_rating": 5,
+      "imdb_rating": 5.1,
       "genres": [
         "Action",
         "Adventure",
@@ -17607,7 +17620,7 @@
       "title": "The Devil's Mouth",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 4.7,
+      "imdb_rating": 4.6,
       "genres": [
         "Horror",
         "Thriller"
@@ -19459,7 +19472,7 @@
       "title": "Nightwatch: Demons Are Forever",
       "year": 2023,
       "type": "Movie",
-      "imdb_rating": 5.8,
+      "imdb_rating": 5.7,
       "genres": [
         "Horror",
         "Mystery",
