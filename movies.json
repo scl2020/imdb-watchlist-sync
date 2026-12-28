@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1401,
-  "updated_at_utc": "2026-12-28T00:01:49+00:00",
+  "updated_at_utc": "2026-12-28T06:03:05+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -12142,7 +12142,7 @@
       "title": "Hellbender",
       "year": 2021,
       "type": "Movie",
-      "imdb_rating": 5.8,
+      "imdb_rating": 5.9,
       "genres": [
         "Horror"
       ],
@@ -12206,7 +12206,7 @@
         "Thriller"
       ],
       "runtime_minutes": 130,
-      "plot": "The theory that it was in fact Edward De Vere, Earl of Oxford, who penned Shakespeare's plays. Set against the backdrop of the succession of Queen Elizabeth I and the Essex rebellion against her.",
+      "plot": "The theory that it was in fact Edward De Vere, Earl of Oxford, who penned Shakespeare's plays, set against the backdrop of the succession of Queen Elizabeth I and the Essex rebellion against her.",
       "imdb_url": "https://www.imdb.com/title/tt1521197/"
     },
     {
@@ -16886,7 +16886,7 @@
       "title": "The Debut",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.7,
+      "imdb_rating": 7.8,
       "genres": [
         "Comedy",
         "Drama",
