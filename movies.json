@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1401,
-  "updated_at_utc": "2026-12-28T16:22:19+00:00",
+  "updated_at_utc": "2026-12-29T00:46:38+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -3146,7 +3146,7 @@
       "title": "Amadeus",
       "year": 1984,
       "type": "Movie",
-      "imdb_rating": 8.4,
+      "imdb_rating": 8.3,
       "genres": [
         "Biography",
         "Drama",
@@ -15626,7 +15626,7 @@
       "title": "Dune: Part Three",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.8,
+      "imdb_rating": 7.7,
       "genres": [
         "Action",
         "Adventure",
@@ -16253,7 +16253,7 @@
       "title": "Blades of the Guardians",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.8,
+      "imdb_rating": 6.7,
       "genres": [
         "Action",
         "Adventure",
@@ -17364,7 +17364,7 @@
       "title": "The Further Mis-Adventures of Cliff Booth",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.3,
       "genres": [
         "Action",
         "Comedy",
@@ -17989,7 +17989,7 @@
       "title": "Batman Knightfall Part 2: Knightquest",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.3,
+      "imdb_rating": 7.2,
       "genres": [
         "Animation",
         "Adventure",
@@ -19472,7 +19472,7 @@
       "title": "Nightwatch: Demons Are Forever",
       "year": 2023,
       "type": "Movie",
-      "imdb_rating": 5.7,
+      "imdb_rating": 5.8,
       "genres": [
         "Horror",
         "Mystery",
@@ -20266,6 +20266,7 @@
       "type": "Movie",
       "imdb_rating": 6.9,
       "genres": [
+        "Biography",
         "Drama",
         "Mystery",
         "Thriller"
