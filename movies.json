@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1401,
-  "updated_at_utc": "2026-12-29T00:46:38+00:00",
+  "updated_at_utc": "2026-12-29T07:45:20+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -3146,7 +3146,7 @@
       "title": "Amadeus",
       "year": 1984,
       "type": "Movie",
-      "imdb_rating": 8.3,
+      "imdb_rating": 8.4,
       "genres": [
         "Biography",
         "Drama",
@@ -12917,7 +12917,7 @@
         "Mystery",
         "Sci-Fi"
       ],
-      "runtime_minutes": 119,
+      "runtime_minutes": 120,
       "plot": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "imdb_url": "https://www.imdb.com/title/tt18270542/"
     },
@@ -16587,7 +16587,7 @@
       "title": "The Devil Wears Prada 2",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.2,
       "genres": [
         "Comedy",
         "Drama"
@@ -17092,7 +17092,7 @@
       "title": "Werwulf",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.6,
+      "imdb_rating": 7.5,
       "genres": [
         "Horror",
         "Thriller"
@@ -17918,7 +17918,7 @@
       "title": "Play House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.2,
       "genres": [
         "Horror"
       ],
