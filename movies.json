@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1401,
-  "updated_at_utc": "2026-12-29T07:45:20+00:00",
+  "updated_at_utc": "2026-12-29T15:59:59+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -15249,7 +15249,8 @@
       "imdb_rating": 5.4,
       "genres": [
         "Drama",
-        "History"
+        "History",
+        "War"
       ],
       "runtime_minutes": 89,
       "plot": "In the winter of 1862, during the Civil War, the U.S. Army sends a volunteer company to patrol the uncharted Western territories.",
@@ -16378,7 +16379,7 @@
       "title": "In a Violent Nature 2",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.8,
+      "imdb_rating": 5.9,
       "genres": [
         "Horror"
       ],
