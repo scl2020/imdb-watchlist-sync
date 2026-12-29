@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1401,
-  "updated_at_utc": "2026-12-29T15:59:59+00:00",
+  "updated_at_utc": "2026-12-29T22:09:26+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -3039,7 +3039,7 @@
         "Drama"
       ],
       "runtime_minutes": 91,
-      "plot": "In Tulsa, Oklahoma in 1964, the rivalry between two gangs, the poor Greasers and the rich Socs, heats up when one gang member accidentally kills a member of the other.",
+      "plot": "1964 in Tulsa, Oklahoma, the rivalry between two youth gangs, the poor Greasers and the rich Socs, heats up when one gang member accidentally kills a member of the other.",
       "imdb_url": "https://www.imdb.com/title/tt0086066/"
     },
     {
@@ -12142,7 +12142,7 @@
       "title": "Hellbender",
       "year": 2021,
       "type": "Movie",
-      "imdb_rating": 5.9,
+      "imdb_rating": 5.8,
       "genres": [
         "Horror"
       ],
@@ -18017,22 +18017,6 @@
       "imdb_url": "https://www.imdb.com/title/tt3881784/"
     },
     {
-      "imdb_id": "tt38973703",
-      "title": "Proxies",
-      "year": 2026,
-      "type": "Movie",
-      "imdb_rating": 7.5,
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime_minutes": 126,
-      "plot": "On Christmas Eve, a man walks into a police station and with a murder confession, but his confession is soon linked to a larger mysterious scheme and an earlier impossible murder case.",
-      "imdb_url": "https://www.imdb.com/title/tt38973703/"
-    },
-    {
       "imdb_id": "tt38980819",
       "title": "The Friend's House Is Here",
       "year": 2026,
@@ -20515,6 +20499,20 @@
       "runtime_minutes": 116,
       "plot": "A three-person crew on a mission to Mars faces an impossible choice when an unplanned passenger jeopardizes the lives of everyone on board.",
       "imdb_url": "https://www.imdb.com/title/tt9203694/"
+    },
+    {
+      "imdb_id": "tt9213874",
+      "title": "Breeder",
+      "year": 2026,
+      "type": "Movie",
+      "imdb_rating": 6.1,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime_minutes": 98,
+      "plot": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
+      "imdb_url": "https://www.imdb.com/title/tt9213874/"
     },
     {
       "imdb_id": "tt9219630",
