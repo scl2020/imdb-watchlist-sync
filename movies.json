@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1399,
-  "updated_at_utc": "2026-12-30T17:37:33+00:00",
+  "count": 1400,
+  "updated_at_utc": "2026-12-30T22:59:14+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -737,6 +737,19 @@
       "runtime_minutes": 115,
       "plot": "A couple falls in love and agrees to meet in six months at the Empire State Building - but will it happen?",
       "imdb_url": "https://www.imdb.com/title/tt0050105/"
+    },
+    {
+      "imdb_id": "tt0050783",
+      "title": "Nights of Cabiria",
+      "year": 1957,
+      "type": "Movie",
+      "imdb_rating": 8.1,
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 110,
+      "plot": "A waifish prostitute wanders the streets of Rome looking for true love but finds only heartbreak.",
+      "imdb_url": "https://www.imdb.com/title/tt0050783/"
     },
     {
       "imdb_id": "tt0050976",
@@ -16959,7 +16972,7 @@
       "title": "Focker In-Law",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.3,
+      "imdb_rating": 6.2,
       "genres": [
         "Comedy",
         "Drama"
@@ -17888,7 +17901,7 @@
       "title": "Play House",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.4,
+      "imdb_rating": 7.2,
       "genres": [
         "Horror"
       ],
