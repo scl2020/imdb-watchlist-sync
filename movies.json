@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1400,
-  "updated_at_utc": "2026-12-31T03:38:17+00:00",
+  "updated_at_utc": "2026-12-31T11:40:13+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -16072,7 +16072,7 @@
       "title": "The Unknown",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.4,
+      "imdb_rating": 6.3,
       "genres": [
         "Drama",
         "Fantasy",
@@ -17618,7 +17618,7 @@
       "title": "The Devil's Mouth",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 4.7,
+      "imdb_rating": 4.6,
       "genres": [
         "Horror",
         "Thriller"
