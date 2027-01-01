@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1401,
-  "updated_at_utc": "2027-01-01T07:33:40+00:00",
+  "count": 1402,
+  "updated_at_utc": "2027-01-01T16:01:09+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -3159,7 +3159,7 @@
       "title": "Amadeus",
       "year": 1984,
       "type": "Movie",
-      "imdb_rating": 8.3,
+      "imdb_rating": 8.4,
       "genres": [
         "Biography",
         "Drama",
@@ -12404,7 +12404,7 @@
         "Thriller"
       ],
       "runtime_minutes": 106,
-      "plot": "Follow the final recruits of a grueling special ops boot camp who encounter a mysterious deadly force.",
+      "plot": "The humid tension of a grueling Ranger selection process dissolves into pure survival horror. Recruit 81 carries the crushing weight of a dead brother into the Georgia wilderness, pushing his physical limits until the sky literally breaks open. This is not a standard training exercise. A towering, mechanical nightmare from another world descends upon the exhausted candidates, turning a test of endurance into a frantic, low-visibility hunt where the military hierarchy shatters against superior, alien technology.",
       "imdb_url": "https://www.imdb.com/title/tt15940132/"
     },
     {
@@ -16312,7 +16312,7 @@
       "title": "Tiny Fugitives",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5.1,
+      "imdb_rating": 5.2,
       "genres": [
         "Comedy"
       ],
@@ -16392,7 +16392,7 @@
       "title": "In a Violent Nature 2",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6,
+      "imdb_rating": 5.9,
       "genres": [
         "Horror"
       ],
@@ -16743,7 +16743,7 @@
       "title": "Pendulum",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 5,
+      "imdb_rating": 4.6,
       "genres": [
         "Horror",
         "Mystery",
@@ -17192,6 +17192,20 @@
       "runtime_minutes": null,
       "plot": "A grieving architect moves to Cape Cod for work after leaving a psychiatric facility. While staying at a historic B&B, he meets a mysterious woman who makes him question his rational beliefs about life and loss.",
       "imdb_url": "https://www.imdb.com/title/tt35621542/"
+    },
+    {
+      "imdb_id": "tt35638092",
+      "title": "Tender Loving Care",
+      "year": 2026,
+      "type": "Movie",
+      "imdb_rating": 7.5,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime_minutes": 107,
+      "plot": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
+      "imdb_url": "https://www.imdb.com/title/tt35638092/"
     },
     {
       "imdb_id": "tt35674521",
@@ -17704,7 +17718,7 @@
       "title": "Artificial",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 7.2,
+      "imdb_rating": 7.3,
       "genres": [
         "Biography",
         "Comedy",
