@@ -1,8 +1,8 @@
 {
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
-  "count": 1400,
-  "updated_at_utc": "2026-12-31T19:05:50+00:00",
+  "count": 1401,
+  "updated_at_utc": "2027-01-01T00:24:52+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -9928,7 +9928,7 @@
         "Drama"
       ],
       "runtime_minutes": 106,
-      "plot": "The story of a young Jack, newly released from serving a prison sentence for a violent crime he committed as a child.",
+      "plot": "The story of Jack, a man in his 20s newly released from serving a prison sentence for a violent crime he committed as a child.",
       "imdb_url": "https://www.imdb.com/title/tt1078188/"
     },
     {
@@ -16737,6 +16737,21 @@
       "runtime_minutes": 94,
       "plot": "In the winter of 1967, residents of a remote Arctic town inexplicably begin experiencing the same disturbing night terrors.",
       "imdb_url": "https://www.imdb.com/title/tt34346088/"
+    },
+    {
+      "imdb_id": "tt34378250",
+      "title": "Pendulum",
+      "year": 2026,
+      "type": "Movie",
+      "imdb_rating": 4.9,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "runtime_minutes": 109,
+      "plot": "A couple journeys to a retreat in New Mexico seeking healing. Patrick grows skeptical of the retreat's leader as Abigail falls under her influence. They wonder if the group's practices offer genuine healing or conceal a terrifying truth.",
+      "imdb_url": "https://www.imdb.com/title/tt34378250/"
     },
     {
       "imdb_id": "tt34379051",
