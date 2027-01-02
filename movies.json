@@ -2,7 +2,7 @@
   "source": "IMDb public watchlist",
   "watchlist_url": "https://www.imdb.com/user/p.pxpvlyl52ptzto5nuczrkyaiha/watchlist/",
   "count": 1402,
-  "updated_at_utc": "2027-01-01T22:09:58+00:00",
+  "updated_at_utc": "2027-01-02T02:44:59+00:00",
   "items": [
     {
       "imdb_id": "tt0010323",
@@ -3159,7 +3159,7 @@
       "title": "Amadeus",
       "year": 1984,
       "type": "Movie",
-      "imdb_rating": 8.3,
+      "imdb_rating": 8.4,
       "genres": [
         "Biography",
         "Drama",
@@ -15426,7 +15426,7 @@
       "title": "The Birthday Party",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 6.4,
+      "imdb_rating": 6.3,
       "genres": [
         "Action",
         "Adventure",
@@ -16743,7 +16743,7 @@
       "title": "Pendulum",
       "year": 2026,
       "type": "Movie",
-      "imdb_rating": 4.6,
+      "imdb_rating": 4.5,
       "genres": [
         "Horror",
         "Mystery",
